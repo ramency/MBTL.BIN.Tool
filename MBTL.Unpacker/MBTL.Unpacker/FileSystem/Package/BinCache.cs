@@ -7,17 +7,18 @@ namespace MBTL.Unpacker
     class BinCache
     {
         private static String m_FullPath = Utils.iGetApplicationPath();
+        private static String m_CacheVersion = "1.46.4";
 
         //FileNames Table
-        private static String m_NamesCache = @"\0.10.2.0\Cache_FN.txt";
+        private static String m_NamesCache = @"\" + m_CacheVersion + "\\Cache_FN.txt";
         private static Dictionary<Int32, String> m_FileNames = new Dictionary<Int32, String>();
 
         //Offsets Table
-        private static String m_OffsetsCache = @"\0.10.2.0\Cache_OT.bin";
+        private static String m_OffsetsCache = @"\" + m_CacheVersion + "\\Cache_OT.bin";
         private static Dictionary<Int32, UInt32> m_Offsets = new Dictionary<Int32, UInt32>();
 
         //Sizes Table
-        private static String m_SizesCache = @"\0.10.2.0\Cache_ST.bin";
+        private static String m_SizesCache = @"\" + m_CacheVersion + "\\Cache_ST.bin";
         private static Dictionary<Int32, Int32> m_Sizes = new Dictionary<Int32, Int32>();
 
         //Archives map
@@ -46,8 +47,9 @@ namespace MBTL.Unpacker
             m_Archives.Add("___French", "data015.bin");
             m_Archives.Add("___Portuguese", "data016.bin");
             m_Archives.Add("___Spanish", "data017.bin");
-            m_Archives.Add("Append_0", "data018.bin"); // BattleRes
-            m_Archives.Add("Append_1", "data019.bin"); // grpdat
+            m_Archives.Add("titleBanner", "data018.bin"); // MB: Twi-Lumina Banner
+            m_Archives.Add("Append_0", "data019.bin"); // BattleRes
+            m_Archives.Add("Append_1", "data020.bin"); // grpdat
         }
 
         private static Boolean iInitFileNamesCache()
