@@ -50,7 +50,7 @@
     <Compile Include="FileSystem\Package\BinCache.cs" />
     <Compile Include="FileSystem\Package\BinEntry.cs" />
     <Compile Include="FileSystem\Package\BinUnpack.cs" />
-    <Compile Include="FileSystem\Package\BinArchiveMap.cs" />
+    <!-- <Compile Include="FileSystem\Package\BinArchiveMap.cs" /> -->
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
