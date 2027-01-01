@@ -47,8 +47,9 @@ namespace MBTL.Unpacker
             m_Archives.Add("___French", "data015.bin");
             m_Archives.Add("___Portuguese", "data016.bin");
             m_Archives.Add("___Spanish", "data017.bin");
-            m_Archives.Add("Append_0", "data018.bin"); // BattleRes
-            m_Archives.Add("Append_1", "data019.bin"); // grpdat
+            m_Archives.Add("titleBanner", "data018.bin"); // MB: Twi-Lumina Banner
+            m_Archives.Add("Append_0", "data019.bin"); // BattleRes
+            m_Archives.Add("Append_1", "data020.bin"); // grpdat
         }
 
         private static Boolean iInitFileNamesCache()
